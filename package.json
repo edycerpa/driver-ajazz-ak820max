@@ -1,0 +1,14 @@
+{
+	"name": "ajazz-ak820max-offline-proxy",
+	"version": "1.0.0",
+	"description": "Offline cache proxy for the AJAZZ WebHID keyboard configurator",
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"axios": "^1.7.9",
+		"cors": "^2.8.5",
+		"express": "^4.21.2"
+	}
+}
