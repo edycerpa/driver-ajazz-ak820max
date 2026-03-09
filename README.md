@@ -15,6 +15,7 @@ Este es un servidor proxy **100% offline, "llave en mano" y transparente** para 
 Al ejecutar este servidor local, creas una copia permanente e independiente en tu propio disco duro. Una vez que descargas los recursos (guardados en `www/`), **junto con las soluciones a la pantalla en blanco**, no volverás a necesitar conexión a internet para usar tu hardware.
 
 ### Cómo usarlo (Para principiantes sin experiencia en código)
+
 1. **Descarga Node.js:** Ve a [https://nodejs.org/](https://nodejs.org/), dale clic al botón verde que dice "LTS" (Recomendado para la mayoría) y descarga el instalador. Al abrirlo, dale "Siguiente" a todo hasta que termine. Node es el programa que permite que nuestra solución funcione.
 2. **Prepara tu Teclado:** Conecta tu teclado a la computadora con su cable USB. Luego, revisa la parte de atrás del teclado y **asegúrate de que el interruptor físico esté en la posición del medio o en el ícono de cable USB**. El software no funciona si lo tienes por Bluetooth o antena 2.4G.
 3. Descomprime esta carpeta y busca el archivo llamado **`ajazz_offline.bat`**. Haz doble clic en él.
@@ -25,8 +26,9 @@ Al ejecutar este servidor local, creas una copia permanente e independiente en t
 > **Nota importante:** La primera vez que abras la página, asegúrate de tener internet en tu casa. La página descargará y guardará permanentemente de forma silenciosa cada imagen, configuración y menú en tu computadora. A partir de esa vez, ya nunca más en la vida vas a necesitar internet para que funcione este software.
 
 ### Solución de Problemas Comunes
-* **Pantalla Naranja Infinita o Error `命令0x23响应超时` (Timeout 0x10 / 0x23)**: Esto no es un error de red ni culpa del software, es tu teclado saturándose ("trabándose") porque se le envían comandos muy rápido. **Solución:** Desconecta el cable USB del teclado, espera 3 segundos y vuélvelo a conectar. Ve a tu navegador y presiona a la vez las teclas `Ctrl` + `F5`.
-* **Teclas Desconfiguradas (e.g. la letra 'N' deja de funcionar)**: Si cambiaste algo grave, simplemente presiona y mantén juntas las teclas **`FN` + `ESC`** de tu teclado físico por unos 5 segundos hasta que veas que sus luces parpadean. Esto lo formatea y lo regresa de fábrica.
+
+- **Pantalla Blanca con pequeña barra naranja congelada o Error `命令0x23响应超时` (Timeout 0x10 / 0x23)**: Esto no es un error de red ni culpa del software, es tu teclado saturándose ("trabándose") porque se le envían comandos muy rápido. **Solución:** Desconecta el cable USB del teclado, espera 3 segundos y vuélvelo a conectar. Ve a tu navegador y presiona a la vez las teclas `Ctrl` + `F5`.
+- **Teclas Desconfiguradas (e.g. la letra 'N' deja de funcionar)**: Si cambiaste algo grave, simplemente presiona y mantén juntas las teclas **`FN` + `ESC`** de tu teclado físico por unos 5 segundos hasta que veas que sus luces parpadean. Esto lo formatea y lo regresa de fábrica.
 
 ---
 
@@ -35,13 +37,15 @@ Al ejecutar este servidor local, creas una copia permanente e independiente en t
 This is a **100% offline, turnkey, fully transparent proxy server** for configuring the magnetic Ajazz AK820MAX (and potentially other WebHID Ajazz keyboards).
 
 ### Why does this exist?
-1. **No traditional software available:** Unbelievably, Ajazz does not provide an official offline installer (e.g., an `.exe`) for this specific model. The *only* way to configure macros, RGB lights, or key remaps is via a web application at `https://ajazz.driveall.cn/`.
+
+1. **No traditional software available:** Unbelievably, Ajazz does not provide an official offline installer (e.g., an `.exe`) for this specific model. The _only_ way to configure macros, RGB lights, or key remaps is via a web application at `https://ajazz.driveall.cn/`.
 2. **Server and Cache Instability:** The official webpage frequently goes down or corrupts the browser's `localStorage` state. When this happens, the web app triggers a **permanent white screen of death** that cannot be fixed by simply refreshing the page.
 3. It is completely unreasonable for a standard end-user to have to dig into Developer Tools to clear memory caches just to change their keyboard's LED color.
 
 By running this local server, you create a permanent, independent cache on your own hard drive. Once you download the dependencies (stored in `www/`), **along with our automated fixes for the blank screen bug**, you will never need an internet connection again to configure your hardware.
 
 ### How to use (For Beginners)
+
 1. **Download Node.js:** Go to [https://nodejs.org/](https://nodejs.org/), click the big green "LTS" button and download the installer. Run it and keep clicking "Next" until it finishes. This just installs the engine we need to run our offline fix.
 2. **Prep your keyboard:** Plug your keyboard into the PC with the USB cable. Turn it around and **make sure the physical switch on the back is set to Wired/USB mode**. The web software does not work if it's set to Bluetooth or wireless.
 3. Extract this folder somewhere and double-click the file named **`ajazz_offline.bat`**.
@@ -52,8 +56,9 @@ By running this local server, you create a permanent, independent cache on your 
 > **Important Note:** Make sure you are connected to the internet the very first time you do this. The software will silently download and permanently cache every image and configuration payload locally. From then on, you never need to connect to the internet again to run this.
 
 ### Troubleshooting
-* **Infinite Orange Loading Bar or `命令0x23响应超时` (Timeout 0x10 / 0x23)**: This is not a network error; it's a hardware fault where the keyboard's internal microchip stalls because it received commands too fast. **Solution:** Unplug the keyboard's USB cable, wait 3 seconds, and plug it back in. Press `Ctrl + F5` on your web browser.
-* **Teclas Stopped Working (e.g. 'N' key broken)**: If the hardware gets glitched, press and hold **`FN + ESC`** for 3 to 5 seconds until the lights blink. This applies a physical factory reset to your layout.
+
+- **White screen with frozen tiny orange loading bar or `命令0x23响应超时` (Timeout 0x10 / 0x23)**: This is not a network error; it's a hardware fault where the keyboard's internal microchip stalls because it received commands too fast. **Solution:** Unplug the keyboard's USB cable, wait 3 seconds, and plug it back in. Press `Ctrl + F5` on your web browser.
+- **Teclas Stopped Working (e.g. 'N' key broken)**: If the hardware gets glitched, press and hold **`FN + ESC`** for 3 to 5 seconds until the lights blink. This applies a physical factory reset to your layout.
 
 ### Disclaimer regarding Logos and Assets
 
